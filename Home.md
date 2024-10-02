@@ -5,6 +5,6 @@ Welcome to the suggestMeUp wiki!
 
 User Stories:
 
-[US1:Creation of Landing Page](http:)
+[US1:Creation of Landing Page](https://github.com/Irfan0025/suggestMeUp/wiki/%5BFront%E2%80%90end%5D-Creation-of-Landing-Page)
 
 
