@@ -8,6 +8,6 @@ There should be header with Title as "SuggestMeUp" and a side bar button (Please
 There should be a dropdown of options to choose from like Mobile Laptops Tablets etc..
 There should be same background image as shown in mockup
 
-Mockuup:
+Mockup:
 
 ![Untitled_page-0001](https://github.com/user-attachments/assets/dbe75785-db57-4ea5-8ac8-c48b5bbe892f)
