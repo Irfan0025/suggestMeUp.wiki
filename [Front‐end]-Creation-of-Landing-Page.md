@@ -10,4 +10,5 @@ There should be same background image as shown in mockup
 
 Mockup:
 
-![Untitled_page-0001](https://github.com/user-attachments/assets/dbe75785-db57-4ea5-8ac8-c48b5bbe892f)
+
+![Untitled (1)_page-0001](https://github.com/user-attachments/assets/308b7412-fe86-4bf8-be69-256d3a3a9199)
