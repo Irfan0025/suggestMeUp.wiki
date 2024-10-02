@@ -4,9 +4,10 @@ As a user when I open the app, I'd like to see a landing page where I'll be aske
 
 Acceptance Criteria:
 
-There should be header with Title as "SuggestMeUp" and a side bar button (Please refer the mockup below)
-There should be a dropdown of options to choose from like Mobile Laptops Tablets etc..
-There should be same background image as shown in mockup
+1. There should be header with Title as "SuggestMeUp" and a side bar button (Please refer the mockup below)
+2. There should be a dropdown of options to choose from like Mobile Laptops Tablets etc..
+3. There should be same background image as shown in mockup
+4. When user enters the app first it should only say "Hey Chief" then when user scroll it should ask the question along with the dropdown
 
 Mockup:
 
